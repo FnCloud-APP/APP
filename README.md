@@ -1,7 +1,7 @@
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/9ff72de8-6cc3-424b-a1db-c3b3e852a0f1" /><div align="center">
+<div align="center">
 
 <!-- 项目 Logo/App 图标 -->
-<img src="[https://via.placeholder.com/128](https://tencentcdna.production.link3.cc/user_create_images/link3_1742225483539/multiple_images/1786157251193)" alt="App Logo" width="28" height="28" style="border-radius: 20%;" />
+<img src="https://tencentcdna.production.link3.cc/user_create_images/link3_1742225483539/multiple_images/1786157251193" alt="App Logo" width="128" height="128" style="border-radius: 20%;" />
 
 # [你的 App 名称]
 
